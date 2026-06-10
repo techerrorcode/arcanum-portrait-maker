@@ -1,0 +1,377 @@
+[
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/ArcanumPortraitMaker.exe",
+    "Bytes": 223821312,
+    "CompressedBytes": 96216840
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/chrome_100_percent.pak",
+    "Bytes": 116089,
+    "CompressedBytes": 106388
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/chrome_200_percent.pak",
+    "Bytes": 187558,
+    "CompressedBytes": 175070
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/d3dcompiler_47.dll",
+    "Bytes": 4741480,
+    "CompressedBytes": 2153639
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/dxcompiler.dll",
+    "Bytes": 25666560,
+    "CompressedBytes": 10187678
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/dxil.dll",
+    "Bytes": 1503600,
+    "CompressedBytes": 694151
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/ffmpeg.dll",
+    "Bytes": 3096576,
+    "CompressedBytes": 1276588
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/icudtl.dat",
+    "Bytes": 10822192,
+    "CompressedBytes": 4625991
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/libEGL.dll",
+    "Bytes": 522752,
+    "CompressedBytes": 235654
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/libGLESv2.dll",
+    "Bytes": 7963648,
+    "CompressedBytes": 3233878
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/LICENSE",
+    "Bytes": 1096,
+    "CompressedBytes": 640
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/LICENSES.chromium.html",
+    "Bytes": 19474757,
+    "CompressedBytes": 2142635
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/af.pak",
+    "Bytes": 610360,
+    "CompressedBytes": 199901
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/am.pak",
+    "Bytes": 989825,
+    "CompressedBytes": 245961
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/ar.pak",
+    "Bytes": 1092515,
+    "CompressedBytes": 249998
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/bg.pak",
+    "Bytes": 1129698,
+    "CompressedBytes": 250056
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/bn.pak",
+    "Bytes": 1456238,
+    "CompressedBytes": 265231
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/ca.pak",
+    "Bytes": 687263,
+    "CompressedBytes": 207974
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/cs.pak",
+    "Bytes": 713897,
+    "CompressedBytes": 224379
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/da.pak",
+    "Bytes": 642047,
+    "CompressedBytes": 201467
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/de.pak",
+    "Bytes": 688266,
+    "CompressedBytes": 214377
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/el.pak",
+    "Bytes": 1243082,
+    "CompressedBytes": 267207
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/en-GB.pak",
+    "Bytes": 556091,
+    "CompressedBytes": 186345
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/en-US.pak",
+    "Bytes": 562214,
+    "CompressedBytes": 187263
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/es-419.pak",
+    "Bytes": 678061,
+    "CompressedBytes": 207345
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/es.pak",
+    "Bytes": 674828,
+    "CompressedBytes": 205974
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/et.pak",
+    "Bytes": 616533,
+    "CompressedBytes": 205245
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/fa.pak",
+    "Bytes": 1020166,
+    "CompressedBytes": 236609
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/fi.pak",
+    "Bytes": 627354,
+    "CompressedBytes": 205028
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/fil.pak",
+    "Bytes": 711710,
+    "CompressedBytes": 208784
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/fr.pak",
+    "Bytes": 733552,
+    "CompressedBytes": 216016
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/gu.pak",
+    "Bytes": 1439086,
+    "CompressedBytes": 263498
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/he.pak",
+    "Bytes": 892715,
+    "CompressedBytes": 225732
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/hi.pak",
+    "Bytes": 1523238,
+    "CompressedBytes": 275058
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/hr.pak",
+    "Bytes": 687133,
+    "CompressedBytes": 214555
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/hu.pak",
+    "Bytes": 734494,
+    "CompressedBytes": 225712
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/id.pak",
+    "Bytes": 607206,
+    "CompressedBytes": 188438
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/it.pak",
+    "Bytes": 664037,
+    "CompressedBytes": 204015
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/ja.pak",
+    "Bytes": 810483,
+    "CompressedBytes": 210547
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/kn.pak",
+    "Bytes": 1651168,
+    "CompressedBytes": 271556
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/ko.pak",
+    "Bytes": 687538,
+    "CompressedBytes": 199740
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/lt.pak",
+    "Bytes": 747396,
+    "CompressedBytes": 220401
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/lv.pak",
+    "Bytes": 744633,
+    "CompressedBytes": 221435
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/ml.pak",
+    "Bytes": 1701775,
+    "CompressedBytes": 276634
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/mr.pak",
+    "Bytes": 1408749,
+    "CompressedBytes": 259368
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/ms.pak",
+    "Bytes": 639802,
+    "CompressedBytes": 192447
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/nb.pak",
+    "Bytes": 613091,
+    "CompressedBytes": 196937
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/nl.pak",
+    "Bytes": 638505,
+    "CompressedBytes": 202319
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/pl.pak",
+    "Bytes": 713495,
+    "CompressedBytes": 224128
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/pt-BR.pak",
+    "Bytes": 668362,
+    "CompressedBytes": 206006
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/pt-PT.pak",
+    "Bytes": 672043,
+    "CompressedBytes": 204777
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/ro.pak",
+    "Bytes": 697778,
+    "CompressedBytes": 211587
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/ru.pak",
+    "Bytes": 1156619,
+    "CompressedBytes": 258726
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/sk.pak",
+    "Bytes": 725683,
+    "CompressedBytes": 228812
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/sl.pak",
+    "Bytes": 695245,
+    "CompressedBytes": 215222
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/sr.pak",
+    "Bytes": 1069470,
+    "CompressedBytes": 245558
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/sv.pak",
+    "Bytes": 620034,
+    "CompressedBytes": 196991
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/sw.pak",
+    "Bytes": 655944,
+    "CompressedBytes": 202053
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/ta.pak",
+    "Bytes": 1692959,
+    "CompressedBytes": 271869
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/te.pak",
+    "Bytes": 1564565,
+    "CompressedBytes": 273820
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/th.pak",
+    "Bytes": 1313478,
+    "CompressedBytes": 237587
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/tr.pak",
+    "Bytes": 667628,
+    "CompressedBytes": 205182
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/uk.pak",
+    "Bytes": 1165026,
+    "CompressedBytes": 255998
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/ur.pak",
+    "Bytes": 1005046,
+    "CompressedBytes": 236729
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/vi.pak",
+    "Bytes": 793190,
+    "CompressedBytes": 209953
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/zh-CN.pak",
+    "Bytes": 567739,
+    "CompressedBytes": 199834
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/locales/zh-TW.pak",
+    "Bytes": 560490,
+    "CompressedBytes": 196503
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/resources.pak",
+    "Bytes": 6794158,
+    "CompressedBytes": 6719568
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/resources/app.asar",
+    "Bytes": 3971007,
+    "CompressedBytes": 3493999
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/snapshot_blob.bin",
+    "Bytes": 341312,
+    "CompressedBytes": 77640
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/v8_context_snapshot.bin",
+    "Bytes": 715208,
+    "CompressedBytes": 204950
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/version",
+    "Bytes": 6,
+    "CompressedBytes": 8
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/vk_swiftshader_icd.json",
+    "Bytes": 106,
+    "CompressedBytes": 89
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/vk_swiftshader.dll",
+    "Bytes": 5624320,
+    "CompressedBytes": 2241014
+  },
+  {
+    "Path": "ArcanumPortraitMaker-win32-x64/vulkan-1.dll",
+    "Bytes": 954880,
+    "CompressedBytes": 370085
+  }
+]

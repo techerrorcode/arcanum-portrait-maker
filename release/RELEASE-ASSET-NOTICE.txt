@@ -1,0 +1,6 @@
+The release ZIP and EXE are not committed to git because they exceed GitHub normal git file size limits.
+
+Expected release asset:
+ArcanumPortraitMaker-v1.0.0-win32-x64.zip
+
+Use `SHA256SUMS.txt` and `RELEASE-MANIFEST.txt` to verify the uploaded asset.

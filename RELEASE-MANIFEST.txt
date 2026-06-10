@@ -1,0 +1,106 @@
+Package: Arcanum Portrait Maker
+Version: 1.0.0
+Build date: 2026-06-10
+GitHub review repository: https://github.com/TechErrorCode/arcanum-portrait-maker
+Nexus uploaded ZIP/build name: ArcanumPortraitMaker-v1.0.0-win32-x64.zip
+
+External release artifacts:
+- ArcanumPortraitMaker-v1.0.0-win32-x64.zip | bytes=146483972 | sha256=E25AE50940064779CF6C109DA26190B8C2CCC1148139DD8BC26268FF352ECD63
+- ArcanumPortraitMaker.exe | bytes=223821312 | sha256=ACF90646101344A4BBA21B48C3A7DAD9691B8DCCA0CF12592CE9CD29937D29A0
+- arcanum-portrait-maker.ico | bytes=370070 | sha256=51E1C6D0F9EEB371204C55E500F3E7F8262A82C350D8C1EF572EFB698D1CFF58
+- arcanum-portrait-maker-logo.png | bytes=2863252 | sha256=02CC2C6E0BD7D180B7BEC2E6C81224D252BDFAAA426437D3F9FCA6C78903B0CF
+- arcanum-portrait-maker-logo-256.png | bytes=159448 | sha256=213D8685890D14E4369CC28C7AED733E75A1CAE318D1FABBFE9BD3055F3ABBE3
+
+Git storage note: the ZIP and EXE exceed GitHub normal git file size limits, so they are not committed in this source tree. The ZIP is intended to be attached as a GitHub Release asset for Nexus review.
+
+What the tool installs or modifies:
+- Only user-selected portrait output files when the user explicitly exports or applies a portrait package.
+- It does not include or install Starter Gallery, Starter Character Pack, Female Small Folk, Malek, Module Expansion, or Arcanum Restored V1 payloads.
+- It does not include original Arcanum game files.
+
+Review source snapshot:
+- source/workbench/scripts/build-portrait-icon.mjs | bytes=1249 | sha256=BC7F9AE988E2DABC497FA53989BD06B6313646E8ED537F79AAFCB526B6E95423
+- source/workbench/scripts/build-portrait-maker.mjs | bytes=784 | sha256=AA4FC204961EAD22CA557A0CB57005F1363C137094231C02C368F2C34D0183BD
+- source/workbench/scripts/package-portrait-maker.mjs | bytes=30233 | sha256=7470488AC2C1D374E1A20BBB9C3DE3F7D5138ECE4720CE298BE9C89E64DD7742
+- source/workbench/tests/portraitApply.test.mjs | bytes=13157 | sha256=19C07720D47F302C21C48BB90312619DE6D1C0C26660C64A70BFBD3A277369D1
+- source/workbench/tests/portraitMakerMode.test.mjs | bytes=1894 | sha256=EA89525E057AFC2CD2C926969943E527BF7EFD03DF0C1775ADFDAD234529EA96
+- source/workbench/tests/portraitPackage.test.mjs | bytes=3565 | sha256=1F276D52338FD7AF7574543457C87127F61FDA5FAEB42FF89DDFC1607283ED30
+- source/workbench/tests/portraitPackageExport.test.mjs | bytes=10902 | sha256=6EB362EED7A5DB1A94557EBCB85AFC9B8F50D3D51399F0E28889E6050CA8D1F1
+- source/workbench/tests/portraitRollback.test.mjs | bytes=9115 | sha256=E17ECDE2357AE2AA12F536E32EDD325D5F44AE13E14E9C59A7E7CE44C31D965A
+
+ZIP contents:
+- ArcanumPortraitMaker-win32-x64/ArcanumPortraitMaker.exe | bytes=223821312 | compressed=96216840
+- ArcanumPortraitMaker-win32-x64/chrome_100_percent.pak | bytes=116089 | compressed=106388
+- ArcanumPortraitMaker-win32-x64/chrome_200_percent.pak | bytes=187558 | compressed=175070
+- ArcanumPortraitMaker-win32-x64/d3dcompiler_47.dll | bytes=4741480 | compressed=2153639
+- ArcanumPortraitMaker-win32-x64/dxcompiler.dll | bytes=25666560 | compressed=10187678
+- ArcanumPortraitMaker-win32-x64/dxil.dll | bytes=1503600 | compressed=694151
+- ArcanumPortraitMaker-win32-x64/ffmpeg.dll | bytes=3096576 | compressed=1276588
+- ArcanumPortraitMaker-win32-x64/icudtl.dat | bytes=10822192 | compressed=4625991
+- ArcanumPortraitMaker-win32-x64/libEGL.dll | bytes=522752 | compressed=235654
+- ArcanumPortraitMaker-win32-x64/libGLESv2.dll | bytes=7963648 | compressed=3233878
+- ArcanumPortraitMaker-win32-x64/LICENSE | bytes=1096 | compressed=640
+- ArcanumPortraitMaker-win32-x64/LICENSES.chromium.html | bytes=19474757 | compressed=2142635
+- ArcanumPortraitMaker-win32-x64/locales/af.pak | bytes=610360 | compressed=199901
+- ArcanumPortraitMaker-win32-x64/locales/am.pak | bytes=989825 | compressed=245961
+- ArcanumPortraitMaker-win32-x64/locales/ar.pak | bytes=1092515 | compressed=249998
+- ArcanumPortraitMaker-win32-x64/locales/bg.pak | bytes=1129698 | compressed=250056
+- ArcanumPortraitMaker-win32-x64/locales/bn.pak | bytes=1456238 | compressed=265231
+- ArcanumPortraitMaker-win32-x64/locales/ca.pak | bytes=687263 | compressed=207974
+- ArcanumPortraitMaker-win32-x64/locales/cs.pak | bytes=713897 | compressed=224379
+- ArcanumPortraitMaker-win32-x64/locales/da.pak | bytes=642047 | compressed=201467
+- ArcanumPortraitMaker-win32-x64/locales/de.pak | bytes=688266 | compressed=214377
+- ArcanumPortraitMaker-win32-x64/locales/el.pak | bytes=1243082 | compressed=267207
+- ArcanumPortraitMaker-win32-x64/locales/en-GB.pak | bytes=556091 | compressed=186345
+- ArcanumPortraitMaker-win32-x64/locales/en-US.pak | bytes=562214 | compressed=187263
+- ArcanumPortraitMaker-win32-x64/locales/es-419.pak | bytes=678061 | compressed=207345
+- ArcanumPortraitMaker-win32-x64/locales/es.pak | bytes=674828 | compressed=205974
+- ArcanumPortraitMaker-win32-x64/locales/et.pak | bytes=616533 | compressed=205245
+- ArcanumPortraitMaker-win32-x64/locales/fa.pak | bytes=1020166 | compressed=236609
+- ArcanumPortraitMaker-win32-x64/locales/fi.pak | bytes=627354 | compressed=205028
+- ArcanumPortraitMaker-win32-x64/locales/fil.pak | bytes=711710 | compressed=208784
+- ArcanumPortraitMaker-win32-x64/locales/fr.pak | bytes=733552 | compressed=216016
+- ArcanumPortraitMaker-win32-x64/locales/gu.pak | bytes=1439086 | compressed=263498
+- ArcanumPortraitMaker-win32-x64/locales/he.pak | bytes=892715 | compressed=225732
+- ArcanumPortraitMaker-win32-x64/locales/hi.pak | bytes=1523238 | compressed=275058
+- ArcanumPortraitMaker-win32-x64/locales/hr.pak | bytes=687133 | compressed=214555
+- ArcanumPortraitMaker-win32-x64/locales/hu.pak | bytes=734494 | compressed=225712
+- ArcanumPortraitMaker-win32-x64/locales/id.pak | bytes=607206 | compressed=188438
+- ArcanumPortraitMaker-win32-x64/locales/it.pak | bytes=664037 | compressed=204015
+- ArcanumPortraitMaker-win32-x64/locales/ja.pak | bytes=810483 | compressed=210547
+- ArcanumPortraitMaker-win32-x64/locales/kn.pak | bytes=1651168 | compressed=271556
+- ArcanumPortraitMaker-win32-x64/locales/ko.pak | bytes=687538 | compressed=199740
+- ArcanumPortraitMaker-win32-x64/locales/lt.pak | bytes=747396 | compressed=220401
+- ArcanumPortraitMaker-win32-x64/locales/lv.pak | bytes=744633 | compressed=221435
+- ArcanumPortraitMaker-win32-x64/locales/ml.pak | bytes=1701775 | compressed=276634
+- ArcanumPortraitMaker-win32-x64/locales/mr.pak | bytes=1408749 | compressed=259368
+- ArcanumPortraitMaker-win32-x64/locales/ms.pak | bytes=639802 | compressed=192447
+- ArcanumPortraitMaker-win32-x64/locales/nb.pak | bytes=613091 | compressed=196937
+- ArcanumPortraitMaker-win32-x64/locales/nl.pak | bytes=638505 | compressed=202319
+- ArcanumPortraitMaker-win32-x64/locales/pl.pak | bytes=713495 | compressed=224128
+- ArcanumPortraitMaker-win32-x64/locales/pt-BR.pak | bytes=668362 | compressed=206006
+- ArcanumPortraitMaker-win32-x64/locales/pt-PT.pak | bytes=672043 | compressed=204777
+- ArcanumPortraitMaker-win32-x64/locales/ro.pak | bytes=697778 | compressed=211587
+- ArcanumPortraitMaker-win32-x64/locales/ru.pak | bytes=1156619 | compressed=258726
+- ArcanumPortraitMaker-win32-x64/locales/sk.pak | bytes=725683 | compressed=228812
+- ArcanumPortraitMaker-win32-x64/locales/sl.pak | bytes=695245 | compressed=215222
+- ArcanumPortraitMaker-win32-x64/locales/sr.pak | bytes=1069470 | compressed=245558
+- ArcanumPortraitMaker-win32-x64/locales/sv.pak | bytes=620034 | compressed=196991
+- ArcanumPortraitMaker-win32-x64/locales/sw.pak | bytes=655944 | compressed=202053
+- ArcanumPortraitMaker-win32-x64/locales/ta.pak | bytes=1692959 | compressed=271869
+- ArcanumPortraitMaker-win32-x64/locales/te.pak | bytes=1564565 | compressed=273820
+- ArcanumPortraitMaker-win32-x64/locales/th.pak | bytes=1313478 | compressed=237587
+- ArcanumPortraitMaker-win32-x64/locales/tr.pak | bytes=667628 | compressed=205182
+- ArcanumPortraitMaker-win32-x64/locales/uk.pak | bytes=1165026 | compressed=255998
+- ArcanumPortraitMaker-win32-x64/locales/ur.pak | bytes=1005046 | compressed=236729
+- ArcanumPortraitMaker-win32-x64/locales/vi.pak | bytes=793190 | compressed=209953
+- ArcanumPortraitMaker-win32-x64/locales/zh-CN.pak | bytes=567739 | compressed=199834
+- ArcanumPortraitMaker-win32-x64/locales/zh-TW.pak | bytes=560490 | compressed=196503
+- ArcanumPortraitMaker-win32-x64/resources.pak | bytes=6794158 | compressed=6719568
+- ArcanumPortraitMaker-win32-x64/resources/app.asar | bytes=3971007 | compressed=3493999
+- ArcanumPortraitMaker-win32-x64/snapshot_blob.bin | bytes=341312 | compressed=77640
+- ArcanumPortraitMaker-win32-x64/v8_context_snapshot.bin | bytes=715208 | compressed=204950
+- ArcanumPortraitMaker-win32-x64/version | bytes=6 | compressed=8
+- ArcanumPortraitMaker-win32-x64/vk_swiftshader_icd.json | bytes=106 | compressed=89
+- ArcanumPortraitMaker-win32-x64/vk_swiftshader.dll | bytes=5624320 | compressed=2241014
+- ArcanumPortraitMaker-win32-x64/vulkan-1.dll | bytes=954880 | compressed=370085

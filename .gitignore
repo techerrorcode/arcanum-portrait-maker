@@ -1,0 +1,8 @@
+*.zip
+*.exe
+*.dll
+*.dat
+*.asar
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,21 @@
+Hello,
+
+This file was quarantined because it includes an EXE for Arcanum Portrait Maker.
+
+I created a public GitHub review repository here: https://github.com/TechErrorCode/arcanum-portrait-maker
+
+The repository includes:
+
+- source/review files
+- release manifest
+- SHA-256 hashes
+- security notes
+- credits
+- install notes
+
+The EXE does not include telemetry, hidden downloads, an updater, or network calls. It is only used as a local helper for creating and installing custom Arcanum portraits more easily.
+
+Please let me know if you need anything else.
+
+Thank you,
+TechErrorCode

@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-06-10T19:11:57.1597150-04:00",
+  "repoUrl": "https://github.com/TechErrorCode/arcanum-portrait-maker",
+  "packageZip": "C:\\Users\\Harley\\Projects\\Arcanum\\public-release\\release-artifacts\\ArcanumPortraitMaker-v1.0.0-win32-x64.zip",
+  "packageZipBytes": 146483972,
+  "packageZipSha256": "E25AE50940064779CF6C109DA26190B8C2CCC1148139DD8BC26268FF352ECD63",
+  "exe": "C:\\Users\\Harley\\Projects\\Arcanum\\public-release\\release-artifacts\\arcanum-portrait-maker-v1.0.0\\ArcanumPortraitMaker-win32-x64\\ArcanumPortraitMaker.exe",
+  "exeBytes": 223821312,
+  "exeSha256": "ACF90646101344A4BBA21B48C3A7DAD9691B8DCCA0CF12592CE9CD29937D29A0",
+  "zipTooLargeForGit": true,
+  "exeTooLargeForGit": true,
+  "zipEntryCount": 75,
+  "sourceSnapshotFileCount": 8,
+  "cleanStandaloneTextScan": "passed: no starter/smallfolk/Dagna/Stella/Loretta/Malek/hushed/restored asset markers in prepared app source",
+  "cleanPackagePathScan": "passed: no forbidden package path hits",
+  "mainWorkbenchRepoPushed": false
+}
